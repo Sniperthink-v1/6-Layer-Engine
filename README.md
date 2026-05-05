@@ -1,4 +1,9 @@
-# Welcome to your Lovable project
+# 6Layer System
+
+This repository is organized as a monolith with separate frontend and backend applications:
+
+- `frontend/` - Vite, React, TypeScript, shadcn-ui, Tailwind CSS
+- `backend/` - Node.js, Express API server
 
 ## Project info
 
@@ -29,11 +34,14 @@ git clone <YOUR_GIT_URL>
 # Step 2: Navigate to the project directory.
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Step 3: Install the frontend and backend dependencies.
+npm run install:all
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the frontend development server.
 npm run dev
+
+# Optional: start the backend API server in another terminal.
+npm run dev:backend
 ```
 
 **Edit a file directly in GitHub**
@@ -59,6 +67,8 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
+- Node.js
+- Express
 
 ## How can I deploy this project?
 
