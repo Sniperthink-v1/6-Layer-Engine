@@ -2,6 +2,11 @@
   "name": "6layer-system-st-main",
   "private": true,
   "version": "0.0.0",
+  "packageManager": "npm@10.9.2",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
     "dev": "npm run dev:frontend",
     "dev:frontend": "npm --prefix frontend run dev",
