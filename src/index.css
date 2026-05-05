@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 13% 9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 9%;
+
+    --primary: 180 58% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 42 67% 56%;
+    --secondary-foreground: 220 13% 9%;
+
+    --muted: 220 13% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 132 32% 67%;
+    --accent-foreground: 220 13% 9%;
+
+    --success: 132 32% 67%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 21 100% 54%;
+
+    --radius: 0.75rem;
+
+    --chart-1: 180 58% 25%;
+    --chart-2: 220 13% 9%;
+    --chart-3: 132 32% 67%;
+    --chart-4: 220 13% 91%;
+    --chart-5: 42 67% 56%;
+    --chart-orange: 24 100% 50%;
+
+    --sidebar-background: 171 30% 8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 171 30% 8%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 169 25% 14%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100% / 0.08;
+    --sidebar-ring: 39 72% 57%;
+    --sidebar-hover: 0 0% 100% / 0.06;
+    --sidebar-active-indicator: 39 72% 57%;
+    
+    --topbar-background: 169 25% 14%;
+    --topbar-border: 0 0% 100% / 0.08;
+    --search-background: 0 0% 100% / 0.08;
+    
+    --text-primary: 220 13% 9%;
+    --text-secondary: 215 16% 47%;
+    --text-tertiary: 220 9% 46%;
+    
+    --assistive-ui: 220 13% 95%;
+  }
+
+  .dark {
+    --background: 220 13% 9%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 13% 14%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 13% 14%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 42 67% 56%;
+    --secondary-foreground: 220 13% 9%;
+
+    --muted: 220 13% 18%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 132 32% 67%;
+    --accent-foreground: 220 13% 9%;
+
+    --success: 132 32% 67%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 4 90% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 18%;
+    --input: 220 13% 18%;
+    --ring: 21 100% 54%;
+
+    --sidebar-background: 171 30% 8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 171 30% 8%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 169 25% 14%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100% / 0.08;
+    --sidebar-ring: 39 72% 57%;
+    --sidebar-hover: 0 0% 100% / 0.06;
+    --sidebar-active-indicator: 39 72% 57%;
+    
+    --topbar-background: 169 25% 14%;
+    --topbar-border: 0 0% 100% / 0.08;
+    --search-background: 0 0% 100% / 0.08;
+    
+    --text-primary: 0 0% 100%;
+    --text-secondary: 215 16% 47%;
+    --text-tertiary: 220 9% 46%;
+    
+    --assistive-ui: 220 13% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
